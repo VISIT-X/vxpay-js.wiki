@@ -18,4 +18,4 @@
 | `VXPay.openOneClick` | `<none>` | `Promise<`[VXPay](https://github.com/VISIT-X/vxpay-js/blob/master/src/VXPay.js)`>` | Open quick payment UI |
 | `VXPay.openAutoReCharge` | `<none>` | `Promise<`[VXPay](https://github.com/VISIT-X/vxpay-js/blob/master/src/VXPay.js)`>` | Open auto-recharge UI |
 | `VXPay.openBalance` | `<none>` | `Promise<`[VXPay](https://github.com/VISIT-X/vxpay-js/blob/master/src/VXPay.js)`>` | Open _Pay open balance_ UI |
-| `VXPay.hooks` | `<none>` | [VXPayPaymentHooksConfig](https://github.com/VISIT-X/vxpay-js/blob/master/src/VXPay/Config/VXPayPaymentHooksConfig.js) | See hooks section |A
+| `VXPay.hooks` | `<none>` | [VXPayPaymentHooksConfig](https://github.com/VISIT-X/vxpay-js/blob/master/src/VXPay/Config/VXPayPaymentHooksConfig.js) | See [hooks section](https://github.com/VISIT-X/vxpay-js/wiki/02---Hooks) |A
