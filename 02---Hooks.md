@@ -1,6 +1,6 @@
 All hooks are basically injectable functions. You can have several handlers on the same event by just assigning more then one handler for event. See examples below.
 
-##### `onAny`
+### `onAny`
 
 Will be triggered on any postMessage send/received with PaymentFrame.
 
@@ -9,7 +9,7 @@ Will be triggered on any postMessage send/received with PaymentFrame.
 vxpay.hooks.onAny(function(msg) {/* do something */});
 ```
 
-##### `onLoad`
+### `onLoad`
 
 Will be triggered when DOM triggers the onLoad handler on iframe HTML element.
 
@@ -18,25 +18,31 @@ Will be triggered when DOM triggers the onLoad handler on iframe HTML element.
 vxpay.hooks.onLoad(function() {/* do something */});
 ```
 
-##### `onContentLoaded`
+### `onContentLoaded`
 
 Will be triggered when PaymentFrame reports `DOMContentLoaded`.
 
 ```javascript
-/** @param {VXPayContentLoadedMessage} msg */
+/** 
+ * @param {VXPayContentLoadedMessage} msg
+ * @link https://github.com/VISIT-X/vxpay-js/blob/master/src/VXPay/Message/VXPayContentLoadedMessage.js
+ */
 vxpay.hooks.onContentLoaded(function(msg) {/* do something */});
 ```
 
-##### `onViewReady`
+### `onViewReady`
 
 Will be triggered when PaymentFrame reports the UI to be ready.
 
 ```javascript
-/** @param {VXPayViewReadyMessage} msg */
+/** 
+ * @param {VXPayViewReadyMessage} msg 
+ * @link https://github.com/VISIT-X/vxpay-js/blob/master/src/VXPay/Message/VXPayViewReadyMessage.js
+ */
 vxpay.hooks.onViewReady(function(msg) {/* do something */});
 ```
 
-##### `onBeforeSend`
+### `onBeforeSend`
 
 Will be triggered before the `postMessage` is being sent to PaymentFrame.
 
@@ -45,20 +51,57 @@ Will be triggered before the `postMessage` is being sent to PaymentFrame.
 vxpay.hooks.onBeforeSend(function(msg) {/* do something */});
 ```
 
-##### `onClose`
+### `onClose`
 
 Will be triggered when the PaymentFrame is closed by user.
 
 ```javascript
-/** @param {VXPayMessage} msg */
+/** 
+ * @param {VXPayIframeCloseMessage} msg
+ * @link https://github.com/VISIT-X/vxpay-js/blob/master/src/VXPay/Message/VXPayIframeCloseMessage.js
+ */
 vxpay.hooks.onClose(function(msg) {/* do something */});
 ```
 
-##### `onSuccess`
+### `onSuccess`
 
 Will be triggered when user processed the payment successfully.
 
 ```javascript
-/** @param {VXPayMessage} msg */
+/**
+ * @param {VXPaySuccessMessage} msg
+ * @link https://github.com/VISIT-X/vxpay-js/blob/master/src/VXPay/Message/VXPaySuccessMessage.js
+ */
 vxpay.hooks.onSuccess(function(msg) {/* do something */});
 ```
+
+### `onLogin`
+
+Will be triggered when user loggs in successfully.
+
+```javascript
+/**
+ * @param {VXPayLoggedInMessage} msg
+ * @link https://github.com/VISIT-X/vxpay-js/blob/master/src/VXPay/Message/VXPayLoggedInMessage.js
+ */
+vxpay.hooks.onLogin(function(msg) {/* do something */});
+```
+
+### `onLogout`
+
+Will be triggered when user loggs out successfully.
+
+```javascript
+/**
+ * @param {VXPayLoggedOutMessage} msg
+ * @link https://github.com/VISIT-X/vxpay-js/blob/master/src/VXPay/Message/VXPayLoggedOutMessage.js
+ */
+vxpay.hooks.onLogout(function(msg) {/* do something */});
+```
+
+### `onFlowChange`
+### `onIsLoggedIn`
+### `onTransferToken`
+### `onAVSStatus`
+### `onBalance`
+### `onActiveAbos`
