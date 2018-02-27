@@ -82,7 +82,7 @@ Will be triggered when user loggs in successfully.
 ```javascript
 /**
  * @param {VXPayLoggedInMessage} msg
- * @link https://github.com/VISIT-X/vxpay-js/blob/master/src/VXPay/Message/VXPayLoggedInMessage.js
+ * @link https://github.com/VISIT-X/vxpay-js/blob/master/src/VXPay/Message/Hooks/VXPayLoggedInMessage.js
  */
 vxpay.hooks.onLogin(function(msg) {/* do something */});
 ```
@@ -100,7 +100,29 @@ vxpay.hooks.onLogout(function(msg) {/* do something */});
 ```
 
 ### `onFlowChange`
+
+Will be triggered when the VXPay UI flow is being changed. Usually happens when some `openBlah` functions are triggered, e.g. `openLogin` or `openVoiceCall`, etc.
+
+```javascript
+/**
+ * @param {VXPayFlowChangedHookMessage} msg
+ * @link https://github.com/VISIT-X/vxpay-js/blob/master/src/VXPay/Message/Hooks/VXPayFlowChangedMessage.js
+ */
+vxpay.hooks.onFlowChange(function(msg) {/* do something */});
+```
+
 ### `onIsLoggedIn`
+
+Will be triggered when the response from `isLoggedIn` action is received from VXPay UI.
+
+```javascript
+/**
+ * @param {VXPayIsLoggedInResponseMessage} msg
+ * @link https://github.com/VISIT-X/vxpay-js/blob/master/src/VXPay/Message/VXPayIsLoggedInResponseMessage.js
+ */
+vxpay.hooks.onIsLoggedIn(function(msg) {/* do something */});
+```
+
 ### `onTransferToken`
 ### `onAVSStatus`
 ### `onBalance`
