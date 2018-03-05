@@ -124,6 +124,49 @@ vxpay.hooks.onIsLoggedIn(function(msg) {/* do something */});
 ```
 
 ### `onTransferToken`
+
+Will be triggered when VXPay UI sends a postMessage with transfer token. This hook is used internally for many actions. Basically, when token is transferred, the Payment UI is complete and shown.
+
+```javascript
+/**
+ * @param {VXPayTransferTokenMessage} msg
+ * @link https://github.com/VISIT-X/vxpay-js/blob/master/src/VXPay/Message/VXPayTransferTokenMessage.js
+ */
+vxpay.hooks.onTransferToken(function(msg) {/* do something */});
+```
+
 ### `onAVSStatus`
+
+Will be triggered when VXPay UI sends a postMessage with AVS status in response to a corresponding request postMessage. This hook is triggered as a response to `getAVSStatus` action.
+
+```javascript
+/**
+ * @param {VXPayAVSStatusMessage} msg
+ * @link https://github.com/VISIT-X/vxpay-js/blob/master/src/VXPay/Message/Actions/VXPayAVSStatusMessage.js
+ */
+vxpay.hooks.onAVSStatus(function(msg) {/* do something */});
+```
+
 ### `onBalance`
+
+Will be triggered when VXPay UI sends a postMessage with current user balance in response to a corresponding request postMessage. This hook is triggered as a response to `getBalance` action.
+
+```javascript
+/**
+ * @param {VXPayBalanceMessage} msg
+ * @link https://github.com/VISIT-X/vxpay-js/blob/master/src/VXPay/Message/Actions/VXPayBalanceMessage.js
+ */
+vxpay.hooks.onBalance(function(msg) {/* do something */});
+```
+
 ### `onActiveAbos`
+
+Will be triggered when VXPay UI sends a postMessage with current user active abos in response to a corresponding request postMessage. This hook is triggered as a response to `getActiveAbos` action.
+
+```javascript
+/**
+ * @param {VXPayActiveAbosMessage} msg
+ * @link https://github.com/VISIT-X/vxpay-js/blob/master/src/VXPay/Message/Actions/VXPayActiveAbosMessage.js
+ */
+vxpay.hooks.onActiveAbos(function(msg) {/* do something */});
+```
