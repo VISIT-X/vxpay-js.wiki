@@ -10,7 +10,7 @@
 | `wmId` | `{Number}` | `<Integer>` | Affiliate id, ask your sales contact |
 | `token` | `{String}` | `TT_e42fb06d-dab4-4866-891c-cfea6b3c84fe` | Access Token - token from VXPay Api to be injected to PayTour |
 | `promoCode` | `{String}` | `vip18superdeal` | Promocode with bonus to be granted after payment |
-| `enableTab` | `{Boolean}` | `true` or `false` | States if the Paytour should be opened in a new tab/window. **Will be anabled automatically for mobile devices.** |
+| `enableTab` | `{Boolean}` | `true` or `false` | States if the Paytour should be opened in a new tab/window. **Will be enabled automatically for mobile devices.** |
 | `wmId` | `{String}` | ??? | Webmaster ID |
 | `wmSubRef` | `{String}` | ??? | Webmaster sub-reference |
 | `wmToken` | `{String}` | ??? | Webmaster token |
