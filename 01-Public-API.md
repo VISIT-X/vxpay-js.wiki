@@ -19,3 +19,4 @@
 | `VXPay.openAutoReCharge` | `Promise<`[VXPay](https://github.com/VISIT-X/vxpay-js/blob/master/src/VXPay.js)`>` | Open auto-recharge UI |
 | `VXPay.openBalance` | `Promise<`[VXPay](https://github.com/VISIT-X/vxpay-js/blob/master/src/VXPay.js)`>` | Open _Pay open balance_ UI |
 | `VXPay.hooks` | `Promise<`[VXPayPaymentHooksConfig](https://github.com/VISIT-X/vxpay-js/blob/master/src/VXPay/Config/VXPayPaymentHooksConfig.js)`>` | See [hooks section](https://github.com/VISIT-X/vxpay-js/wiki/02---Hooks) |
+| `VXPay.changeLanguage` | `Promise<`[VXPay](https://github.com/VISIT-X/vxpay-js/blob/master/src/VXPay.js)`>` | Change the payment/funnel UI language. Since `2.6.0-beta` |
