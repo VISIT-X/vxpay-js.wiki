@@ -11,4 +11,4 @@ vxpay.openSignup(flowOptions);
 
 Those options would then be applied on the UI of the signup form:
 
-@TODO add image
+![UI with options](https://github.com/VISIT-X/vxpay-js/raw/master/docs/signup-options.png)
